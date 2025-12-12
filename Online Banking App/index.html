@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Banking Mock</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Login Screen -->
+  <div class="login-container" id="loginSection">
+    <h2>Bank Login</h2>
+    <input type="text" id="loginUser" placeholder="Username">
+    <input type="password" id="loginPin" placeholder="PIN">
+    <button id="loginBtn">Login</button>
+    <p id="loginMsg"></p>
+  </div>
+
+  <!-- Dashboard -->
+  <div class="dashboard hidden" id="dashboard">
+    <h2>Welcome, <span id="displayUser"></span></h2>
+
+    <div class="balance-box">
+      <h3>Current Balance:</h3>
+      <p id="balanceAmount">₹0</p>
+    </div>
+
+    <!-- Transfer money -->
+    <div class="transfer-box">
+      <h3>Transfer Money</h3>
+      <input type="text" id="transferTo" placeholder="Transfer to (username)">
+      <input type="number" id="transferAmount" placeholder="Amount">
+      <button id="transferBtn">Send</button>
+      <p class="error" id="transferMsg"></p>
+    </div>
+
+    <!-- Transaction History -->
+    <h3>Transaction History</h3>
+    <ul id="transactionList"></ul>
+
+    <button id="logoutBtn" class="logout">Logout</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
